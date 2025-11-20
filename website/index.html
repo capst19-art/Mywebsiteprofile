@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Modern Portfolio Website</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+      <!-- NAVBAR -->
+      <nav>
+            <div class="logo">MyPortfolio</div>
+            <ul>
+                  <li><a href="#home" class="active">Home</a></li>
+                  <li><a href="#work">Work</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#profile">Profile</a></li>
+            </ul>
+      </nav>
+
+      <!-- HOME -->
+      <section id="home">
+            <div class="home-container fade-in" style="display:flex; align-items:center; justify-content:space-between; gap:400px; flex-wrap:wrap;">
+                  <div class="left" style="flex:1; max-width:520px; text-align:left;">
+                        <h1>Hello, I'm <span style="color:#38bdf8">Bryan Lumangaya</span></h1>
+                        <p>A beginner developer who loves building backend systems, IoT projects, and clean user experiences.</p>
+                        <a class="btn" href="#work">See My Work</a>
+                        <!-- Contact Me Section -->
+                        <div class="contact-me">
+                              <div class="soc-med">
+                                    <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub">
+                                          <i class="fab fa-github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn">
+                                          <i class="fab fa-linkedin"></i>
+                                    </a>
+                                    <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter">
+                                          <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="https://facebook.com/yourusername" target="_blank" aria-label="Facebook">
+                                          <i class="fab fa-facebook"></i>
+                                    </a>
+                              </div>
+                              </div>
+                  </div>
+                  
+
+                  <div class="right" style="flex:1; min-width:260px; display:flex; justify-content:center;">
+                        <div class="owner-img-wrapper">
+                              <img src="/assets/illustration-anime-city.jpg" class="owner-img" />
+                        </div>
+                  </div>                  
+            </div>
+      </section>
+
+      <!-- WORK -->
+      <section id="work" style="background: #1a1f2e;">
+            <h1 class="work-title">My Work</h1>
+            <div class="fade-in" style="width:100%">
+                  <div class="work-grid" style="margin-top:20px;">
+                        <div class="card">
+                              <h3>IoT Moving Trashcan</h3>
+                              <p>A trash bin that moves to catch misthrown trash using sensors.</p>
+                        </div>
+
+                        <div class="card">
+                              <h3>Boarding House System</h3>
+                              <p>A full web system for handling tenants, payments, and rooms.</p>
+                        </div>
+
+                        <div class="card">
+                              <h3>FinOps Dashboard</h3>
+                              <p>Interactive analytics dashboard for monitoring revenue.</p>
+                        </div>
+
+                        <div class="card">
+                              <h3>CLI Tools</h3>
+                              <p>Utility tools for automating developer workflows.</p>
+                        </div>
+                  </div>
+            </div>
+            
+            <div style="margin-top:40px; text-align:center;">
+                  <button>Use Calculator</button>
+            </div>
+            
+            <div class="wrap">
+              <div class="card-calc" role="application">
+                <span class="close-calculator">&times;</span>
+                <div class="meta">
+                  <div class="title">Calculator</div>
+                </div>
+          
+                <div class="display" id="display" aria-live="polite">
+                  <div class="result" id="result">0</div>
+                </div>
+          
+                <div class="kbd" id="keys">
+                  <button class="key ghost" data-action="clear">AC</button>
+                  <button class="key ghost" data-action="back">⌫</button>
+                  <button class="key ghost" data-value="%">%</button>
+                  <button class="key op" data-value="/">÷</button>
+          
+                  <button class="key num" data-value="7">7</button>
+                  <button class="key num" data-value="8">8</button>
+                  <button class="key num" data-value="9">9</button>
+                  <button class="key op" data-value="*">×</button>
+          
+                  <button class="key num" data-value="4">4</button>
+                  <button class="key num" data-value="5">5</button>
+                  <button class="key num" data-value="6">6</button>
+                  <button class="key op" data-value="-">−</button>
+          
+                  <button class="key num" data-value="1">1</button>
+                  <button class="key num" data-value="2">2</button>
+                  <button class="key num" data-value="3">3</button>
+                  <button class="key op" data-value="+">+</button>
+          
+                  <button class="key num span2" data-value="0">0</button>
+                  <button class="key num" data-value=".">.</button>
+                  <button class="key op" data-action="eval">=</button>
+                </div>
+          
+              </div>
+            </div>
+          
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about-section" style="background:#0f172a; padding:80px 20px;">
+            <div class="about-container fade-in">
+                <h1 class="about-title">About Me</h1>
+        
+                <div class="about-content">
+                    <!-- Right: Text & Features -->
+                    <div class="about-right">
+                        <div class="about-card">
+                            <p>
+                                I am a beginner developer focusing on backend development, databases, IoT hardware, and building smooth
+                                user interfaces. I love creating functional systems, learning new technologies, and turning ideas into
+                                real-world projects.
+                            </p>
+                        </div>
+        
+                              <div class="skills-horizontal">
+                                <div class="skill">
+                                    <i class="fab fa-html5"></i>
+                                    <span>HTML</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fab fa-css3-alt"></i>
+                                    <span>CSS</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fab fa-js-square"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fab fa-python"></i>
+                                    <span>Python</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fas fa-database"></i>
+                                    <span>MySQL</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fab fa-git-alt"></i>
+                                    <span>Git & GitHub</span>
+                                </div>
+                                <div class="skill">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Tailwind CSS</span>
+                                </div>
+                            </div>
+        
+                        <!-- Experience / Timeline -->
+                        <div class="about-timeline">
+                            <div class="timeline-item">
+                                <h4>2025 - Present</h4>
+                                <p>Learning backend development and creating personal projects using Spring Boot, FastAPI, and MariaDB.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h4>2023 - 2024</h4>
+                                <p>Explored IoT hardware projects, building automated systems and smart devices.</p>
+                            </div>
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+      <script type="module" src="/script.js"></script>
+</body>
+</html>
